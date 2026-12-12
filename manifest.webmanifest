@@ -1,0 +1,18 @@
+{
+  "name": "Aprende con Tuki",
+  "short_name": "Tuki",
+  "description": "Aprende jugando: inglés, matemáticas, lectura y números para niños de 3 a 12 años. Gratis y sin anuncios.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fff7ea",
+  "theme_color": "#0f8fd6",
+  "categories": ["education", "kids"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

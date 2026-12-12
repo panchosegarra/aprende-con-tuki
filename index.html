@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Aprende con Tuki</title>
+<meta name="description" content="Aprende jugando: lecciones cortas en español para niños de 3 a 12 años. Inglés, matemáticas, lectura, números, colores, formas y animales, con rachas, premios y un tucán guía. Gratis y sin anuncios.">
+<meta name="theme-color" content="#0f8fd6">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Tuki">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Inicio: elegir perfil -->
+<section id="pick" class="scr on">
+  <div class="hero">
+    <svg class="scene" viewBox="0 0 800 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <circle cx="660" cy="70" r="46" fill="#ffe27a"/><circle cx="660" cy="70" r="70" fill="#ffe27a" opacity=".25"/>
+      <g fill="#fff" opacity=".85"><ellipse cx="150" cy="70" rx="58" ry="18"/><ellipse cx="190" cy="58" rx="40" ry="20"/><ellipse cx="470" cy="46" rx="44" ry="13"/><ellipse cx="500" cy="38" rx="28" ry="14"/></g>
+      <path d="M0 220 C120 170 230 200 330 180 C450 156 560 200 800 160 L800 300 L0 300Z" fill="#1aa86a" opacity=".55"/>
+      <path d="M0 250 C140 210 260 246 400 226 C560 204 660 244 800 214 L800 300 L0 300Z" fill="#139a5c"/>
+      <path d="M0 278 C160 258 320 284 480 268 C620 254 720 276 800 266 L800 300 L0 300Z" fill="#0d7f4a"/>
+      <g transform="translate(70 168)"><path d="M18 120 C20 70 14 40 22 0" stroke="#7a4a1e" stroke-width="10" fill="none" stroke-linecap="round"/><g fill="#22c55e"><ellipse cx="0" cy="6" rx="34" ry="12" transform="rotate(-20)"/><ellipse cx="44" cy="2" rx="34" ry="12" transform="rotate(20 44 2)"/><ellipse cx="22" cy="-10" rx="12" ry="30"/></g></g>
+      <g transform="translate(720 176)"><path d="M10 110 C12 64 6 36 14 0" stroke="#7a4a1e" stroke-width="9" fill="none" stroke-linecap="round"/><g fill="#16a34a"><ellipse cx="-6" cy="6" rx="30" ry="10" transform="rotate(-24 -6 6)"/><ellipse cx="34" cy="4" rx="30" ry="10" transform="rotate(24 34 4)"/></g></g>
+    </svg>
+    <div class="hero-in">
+      <div class="hero-tuki" id="heroTuki"></div>
+      <div class="hero-txt">
+        <h1>Aprende con Tuki</h1>
+        <p id="heroSub">Lecciones cortas para aprender jugando, de 3 a 12 años.</p>
+      </div>
+    </div>
+  </div>
+  <div class="wrap">
+    <h2 class="pick-h" id="pickH">¿Quién va a aprender hoy?</h2>
+    <div class="kids" id="kids"></div>
+    <div class="pick-foot">
+      <button class="btn ghost sm" id="btnInstall">Instalar en el celular</button>
+      <button class="btn ghost sm" id="btnParents">Para papás y mamás</button>
+      <button class="btn ghost sm icon" id="btnSound" aria-label="Sonido"></button>
+    </div>
+    <p class="fine">Gratis y sin anuncios. El progreso se guarda solo en este equipo.</p>
+  </div>
+</section>
+
+<!-- Inicio del perfil -->
+<section id="home" class="scr">
+  <header class="top">
+    <button class="who" id="who" aria-label="Cambiar de perfil"></button>
+    <div class="tabs" id="tabs" role="tablist"></div>
+    <div class="chips" id="chips"></div>
+  </header>
+  <div class="home-grid">
+    <aside class="side" id="side"></aside>
+    <main id="main"></main>
+  </div>
+  <nav class="bnav" id="bnav">
+    <button data-v="learn" class="on"><span class="bi" id="biLearn"></span>Aprender</button>
+    <button data-v="prizes"><span class="bi" id="biPrize"></span>Premios</button>
+  </nav>
+</section>
+
+<!-- Lección -->
+<section id="les" class="scr">
+  <div class="lhead">
+    <button class="lx" id="lx" aria-label="Salir de la lección"></button>
+    <div class="bar"><i id="lbar"></i></div>
+    <div class="hp" id="lhp"></div>
+  </div>
+  <div class="combo" id="combo"></div>
+  <div class="lbody" id="lbody"></div>
+  <div class="lfoot" id="lfoot"><button class="btn wide" id="lcheck" disabled>Comprobar</button></div>
+  <div class="sheet" id="sheet"></div>
+</section>
+
+<!-- Resultado -->
+<section id="res" class="scr">
+  <div class="res-in" id="resIn"></div>
+</section>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true"><div class="mbox" id="mbox"></div></div>
+<div class="toast" id="toast"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<script src="art.js"></script>
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
